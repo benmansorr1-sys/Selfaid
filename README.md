@@ -1,3 +1,4 @@
+
 # SelfAid
 
 SelfAid - Autonomous AI first-aid agent for humanitarian emergencies
@@ -8,11 +9,11 @@ SelfAid is a free, open-source humanitarian AI application that provides first a
 
 ## Features
 
-- **Multi-modal Input**: Voice, pictograms, photos, touch interface
-- **Mountain Mode**: Works offline with fall detection and SOS
-- **Zero Hallucination**: RAG system based on WHO and Red Cross protocols
-- **Auto Emergency Calls**: Automatic 112/911 calls with GPS
-- **Hybrid Architecture**: Edge AI for offline functions + Cloud AI for advanced features
+- Multi-modal Input: Voice, pictograms, photos, touch interface
+- Mountain Mode: Works offline with fall detection and SOS
+- Zero Hallucination: RAG system based on WHO and Red Cross protocols
+- Auto Emergency Calls: Automatic 112/911 calls with GPS
+- Hybrid Architecture: Edge AI for offline functions + Cloud AI for advanced features
 
 ## Requirements
 
@@ -23,7 +24,129 @@ SelfAid is a free, open-source humanitarian AI application that provides first a
 
 ## Installation
 
-1. Clone the repository:
-```bash
+Step 1: Clone the repository
+
 git clone https://github.com/benmansorr1-sys/Selfaid.git
 cd Selfaid
+Step 2: Install dependencies
+
+pip install -r requirements.txt
+
+Step 3: Set up your Qwen API key
+- Create a file named .env
+- Add your API key: QWEN_API_KEY=your_api_key_here
+
+## Testing Instructions
+
+Run the main application:
+
+python test_selfaid.py
+
+Test specific features:
+
+Test Voice Input:
+
+python test_selfaid.py --test voice
+
+Test Image Analysis:
+
+python test_selfaid.py --test vision
+
+Test Mountain Mode (Offline):
+
+python test_selfaid.py --test mountain-mode
+
+Test Emergency Call:
+
+python test_selfaid.py --test emergency-call
+
+Expected Output:
+- Application should start without errors
+- Voice input should be recognized
+- Image analysis should return first-aid guidance
+- Mountain Mode should detect falls and trigger SOS
+
+## Usage
+
+Step 1: Launch the app
+
+python main.py
+
+Step 2: Describe your pain
+- Touch the body map, OR
+- Use voice input, OR
+- Upload a photo
+
+Step 3: Receive guidance
+- AI will provide step-by-step first aid instructions
+- Based on WHO and Red Cross protocols
+
+## Architecture
+
+SelfAid uses a Hybrid Architecture:
+
+- Edge AI (Offline): Fall detection, SOS activation, GPS storage
+- Cloud AI (Online): Qwen-VL (vision), Qwen-Audio (voice), Qwen-Max (reasoning)
+- RAG System: Retrieves from WHO, Red Cross, ICD-11 databases
+
+See architecture_diagram.png for visual representation.
+
+## Project Structure
+Selfaid/
+├── LICENSE
+├── README.md
+├── test_selfaid.py
+├── main.py
+├── src/
+│ ├── voice_input.py
+│ ├── vision_analysis.py
+│ ├── mountain_mode.py
+│ └── emergency_call.py
+└── requirements.txt
+
+## Technologies Used
+
+- Qwen Cloud AI: Qwen-VL, Qwen-Audio, Qwen-Max
+- RAG: WHO and Red Cross protocols
+- Edge AI: Offline fall detection
+- LoRa (optional): USB-C devices for long-range SOS
+
+## Business Model
+
+- B2C: 100% free for individuals (humanitarian mission)
+- B2B: SelfAid Guardian for electric/autonomous vehicles (funds B2C)
+
+## Team
+
+Mansour Benaissa - Project Lead and Co-Inventor
+- Top 33 finalist at WIPO Global Awards 2026
+- 35+ years experience as professional plumber
+- Co-inventor of mechanical automatic shower device
+
+## Contributing
+
+We welcome contributors! Looking for:
+- Python/AI Developers (Qwen API, RAG)
+- Mobile Developers (React Native/Flutter)
+- Medical Advisors (volunteers)
+
+## License
+
+MIT License - See LICENSE file for details
+
+## Contact
+
+- GitHub: https://github.com/benmansorr1-sys/Selfaid
+- Devpost: https://devpost.com/software/selfaid
+- Discord: benmansorr1-sys
+
+## Acknowledgments
+
+- Qwen Cloud for AI models
+- WHO and Red Cross for medical protocols
+- Global AI Hackathon Series with Qwen Cloud
+
+---
+
+Save Lives. Not Data.
+
