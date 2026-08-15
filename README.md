@@ -3,6 +3,14 @@
 
 SelfAid - Autonomous AI first-aid agent for humanitarian emergencies
 
+# 🚑 SelfAid - Autonomous AI First-Aid Agent
+
+[![Hackathon](https://img.shields.io/badge/Global%20AI%20Hackathon-Qwen%20Cloud-blue?style=for-the-badge)](https://devpost.com/software/selfaid-uwgoij)
+[![Devpost](https://img.shields.io/badge/View%20on%20Devpost-Submit%20&%20Support-orange?style=for-the-badge&logo=devpost)](https://devpost.com/software/selfaid-uwgoij)
+
+> **Save Lives. Not Data.**  
+> A free, open-source humanitarian AI application that provides first-aid guidance even without internet.
+
 ## Description
 
 SelfAid is a free, open-source humanitarian AI application that provides first aid guidance even without internet. It uses multi-modal input (voice, pictograms, photos) and works with Qwen Cloud AI.
@@ -149,4 +157,5 @@ MIT License - See LICENSE file for details
 ---
 
 Save Lives. Not Data.
+Add Devpost hackathon badge and link
 
