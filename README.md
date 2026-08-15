@@ -157,5 +157,5 @@ MIT License - See LICENSE file for details
 ---
 
 Save Lives. Not Data.
-Add Devpost hackathon badge and link
+
 
