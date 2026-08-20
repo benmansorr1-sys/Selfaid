@@ -159,3 +159,27 @@ MIT License - See LICENSE file for details
 Save Lives. Not Data.
 
 
+---
+
+## 🛡️ Future Roadmap, Safety Protocols & Market Positioning
+
+SelfAid is built with a deep understanding of real-world emergency constraints, medical ethics, and long-term sustainability. As we move beyond the hackathon phase, our development is guided by the following core principles:
+
+### 1. Market Positioning & Offline Resilience
+While advanced clinical AI systems (like Google's AMIE) excel in real-time video consultations for stable patients with reliable internet, **SelfAid is purpose-built for a different reality: emergency, offline, and low-resource scenarios.** 
+- **Hardware Agnostic:** We are developing a "Quantized/Lightweight Edition" to ensure core features run smoothly on older or low-RAM devices, reserving heavy cloud processing (Qwen-VL/Max) only for when connectivity is available.
+- **Fallback Communication:** While Mesh networks are a future goal, our immediate priority is a robust SMS fallback mechanism that triggers automatically upon detecting the faintest GSM signal, ensuring no SOS is ever lost.
+
+### 2. Regulatory Clarity & Safety First
+- **Not a Diagnostic Device:** SelfAid is strictly positioned as a **First-Aid Facilitator and Communication Bridge**. It does not replace professional medical diagnosis or human judgment.
+- **Objective Triage Protocol:** Recognizing that pain perception is subjective and can be masked by shock, our system prioritizes objective red-flag symptoms (e.g., severe bleeding, breathing difficulty, unconsciousness) over the user's subjective pain description to trigger immediate emergency protocols.
+- **Zero Hallucination:** All medical guidance is strictly anchored to validated WHO and Red Cross protocols via a RAG (Retrieval-Augmented Generation) system.
+
+### 3. Sustainable Open-Source Model
+To ensure the longevity of this humanitarian mission without relying on donations or compromising user privacy (no ads, no data selling):
+- **B2C (Individuals):** 100% free, open-source (MIT License), with all sensitive medical data processed locally via Edge Computing.
+- **B2B (SelfAid Guardian):** A commercial licensing model targeting automotive manufacturers (EVs/autonomous vehicles) and insurance fleets. Revenue from B2B directly funds the continuous development and server costs of the free B2C humanitarian application.
+
+*SelfAid: Save Lives. Not Data.* 💙
+
+
