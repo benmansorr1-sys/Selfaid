@@ -1,0 +1,16 @@
+# Secrets : ne jamais publier
+.env
+.env*
+*.env
+*secret*
+*token*
+*.key
+*.pem
+api_key*
+config.php
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
